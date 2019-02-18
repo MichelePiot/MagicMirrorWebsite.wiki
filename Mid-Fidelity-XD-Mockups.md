@@ -1,0 +1,1 @@
+![](https://github.com/MichelePiot/MagicMirrorWebsite/blob/master/MagicMirror%20Mid%20Fidelity%20Mockups.pdf)
